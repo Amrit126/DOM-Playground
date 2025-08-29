@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>DOM Playground</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>DOM Playground</h1>
+        </header>
+
+        <div class="box">
+            <h2>1. Dropdown menu</h2>
+            <button id="menu" class="btn-styling">Menu☰</button>
+            <ul id="menu-items">
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+                <li>Item 4</li>
+            </ul>
+        </div>
+
+        <div class="box" id="to-do">
+            <h2>2. To-Do List</h2>
+            <label for="task"><input id="task" type="text" placeholder="Practice JavaScript"></label>
+            <button id="add" class="btn-styling">Add Tasks</button>
+            <ul id="to-do-list">
+
+            </ul>
+        </div>
+
+        <div class="box" id="notes-section">
+            <h2>3. Notes Section</h2>
+            <div class="notes-input">
+                <label>Add Title: <input id="nTitle" type="text"></label>
+                <label>Add Description: <textarea id="nDescription" placeholder="Write something"></textarea></label>
+                <button id="nButton" class="btn-styling">Submit</button>
+            </div>
+            <div id="notes-list">
+
+            </div>
+        </div>
+
+        <div class="box" id="theme">
+            <h2>4. Theme Changer</h2>
+            <button class="btn-styling" id="toggle">Toggle Theme</button>
+        </div>
+
+        <div class="box" id="form">
+            <h2>5. Form validation</h2>
+            <form>
+                <label for="form-name">Name: <input type="text" id="form-name"></label>
+                <label for="form-email" >Email: <input type="email" id="form-email"></label>
+                <label for="form-password" >Passwrod: <input type="password" minlength="8" maxlength="16"
+                     id="form-password"></label>
+                <button id="form-btn" class="btn-styling">Submit</button>
+            </form>
+        </div>
+    </body>
+</html>
