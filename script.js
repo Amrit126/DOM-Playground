@@ -4,13 +4,15 @@
 const dropdown = document.getElementById("menu");
 const list = document.getElementById("menu-items");
 
-dropdown.addEventListener("click", ()=>{
-    if (list.style.display === "none"){
+dropdown.addEventListener("click", callback);
+
+function callback(){
+    if (list.style.display !== "block"){
         list.style.display = "block";
     }else{
         list.style.display = "none";
     };
-});
+}
 
 document.body.addEventListener("click", (e)=>{
     if (list.style.display === "block" && !(list.contains(e.target)) && e.target !== dropdown){

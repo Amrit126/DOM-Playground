@@ -25,7 +25,8 @@ header{
     padding: 10px;
     border: none;
     cursor: pointer;
-    border-radius: 20px;
+    width: 80px;
+    border-radius: 0px;
     transition: all 0.3s ease;
 }
 
